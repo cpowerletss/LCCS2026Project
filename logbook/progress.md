@@ -1,6 +1,7 @@
 # Progress
 
 Name:
+
 Project title:
 
 ## Checklist
