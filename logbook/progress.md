@@ -64,9 +64,9 @@ For each week: set a short target at the start of class, then fill in the rest a
 Your commit history on GitHub records the pushes, so just note your commit message.
 
 ### Week 1 (date: )
-- Target:Get my website up and running, get familiar with vscode. 
+- Target:
 - Done:
-Got my my vscode repo up 
+
 
 - Problems / notes:
 
