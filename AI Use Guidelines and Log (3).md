@@ -40,7 +40,7 @@ Copy this form for each prompt. If you never use AI, write "No AI used" and the 
 
 | Item | Your answer |
 |---|---|
-| Date generated | |
+| Date generated | 8678 |
 | AI tool and version | |
 | Developer (company) | |
 | Stage (portfolio, or AAC stage 1 to 5) | |
